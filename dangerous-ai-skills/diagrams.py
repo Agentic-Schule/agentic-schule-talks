@@ -143,7 +143,7 @@ p = 'sp'
 b = []
 b.append('<rect x="0" y="200" width="290" height="110" rx="12" class="box-accent"/>')
 b.append(text(145, 248, 'wshobson/agents', 't-head t-code', 24, 'middle'))
-b.append(text(145, 282, '42,000 stars', 't-muted', 24, 'middle'))
+b.append(text(145, 282, '43,000 stars', 't-muted', 24, 'middle'))
 cats = ['claudemarketplaces.com', 'skills.sh (install counter)', 'aiskillstore/marketplace', 'bachsh/supermarket', 'claude-skill-registry', '“awesome-skills” mirrors']
 for i, c in enumerate(cats):
     y = 30 + i * 78

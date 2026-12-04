@@ -213,12 +213,12 @@ HTTP/2 302
 location: https://stitch.withgoogle.com/docs/sdk/ai-sdk
 ```
 
-<p class="source">curl -sI, 5 November 2026</p>
+<p class="source">curl -sI, 5 December 2026</p>
 
 Note:
 **Say:** This is what you see today: a redirect to Google. Don't open it in the browser here, curl only shows the headers. It is the state of this one moment, and that state belongs to somebody else.
 
-**Sources:** Resting state on 5 November 2026 (curl -sI).
+**Sources:** Resting state on 5 December 2026 (curl -sI).
 
 ---
 
@@ -341,12 +341,12 @@ Note:
 
 <p class="fragment">The same file can do more in one agent than in another.</p>
 
-<p class="source">agentskills.io/specification · code.claude.com/docs/en/skills · gemini-cli packages/core/src/skills/skillLoader.ts (3fd7d26) · codex codex-rs/skills/src/parser.rs (2c502d8) · antigravity.google/docs/skills · 6 November 2026</p>
+<p class="source">agentskills.io/specification · code.claude.com/docs/en/skills · gemini-cli packages/core/src/skills/skillLoader.ts (3fd7d26) · codex codex-rs/skills/src/parser.rs (2c502d8) · antigravity.google/docs/skills · 5 December 2026</p>
 
 Note:
 **Say:** The frontmatter differs per agent. Claude Code reads 20 fields, including hooks and allowed-tools. Codex and Antigravity read only a few. The same file can do more in one agent than in another.
 
-**Sources:** Frontmatter per agent, as of 6 November 2026. Specification: name and description required, license, compatibility, metadata and allowed-tools (experimental) optional. Claude Code: 20 fields, adds among others when_to_use, disable-model-invocation, user-invocable, disallowed-tools, model, effort, context: fork, agent, hooks ("Hooks that Claude Code registers when the skill is invoked and keeps running for the rest of the session"), paths, shell. allowed-tools in Claude Code: "Tools Claude can use without asking permission during the turn that invokes this skill." Gemini CLI parses only name and description (skillLoader.ts). Codex parses description (required), name (optional, falls back to a default) and metadata.short-description (parser.rs). Since 18 June 2026, Gemini CLI is reserved for Gemini Code Assist Standard/Enterprise. Free and Google AI Pro/Ultra users moved to Antigravity CLI (gemini-cli README). Antigravity is closed source; its docs list only name ("optional", "Defaults to the folder name if not provided") and description ("required"). On the slide, "Every agent reads" means: every agent here parses name and description; Codex and Antigravity treat name as optional. The same file can do more in one agent than in another.
+**Sources:** Frontmatter per agent, as of 5 December 2026. Specification: name and description required, license, compatibility, metadata and allowed-tools (experimental) optional. Claude Code: 20 fields, adds among others when_to_use, disable-model-invocation, user-invocable, disallowed-tools, model, effort, context: fork, agent, hooks ("Hook definitions as a YAML map keyed by event name, such as `PreToolUse`." The hooks docs add: "Skill hooks: these don't run before you or Claude invoke the skill. They're removed when you exit or leave the conversation with a command such as /clear or /resume."), paths, shell. allowed-tools in Claude Code: "Tools Claude can use without asking permission during the turn that invokes this skill." Gemini CLI parses only name and description (skillLoader.ts). Codex parses description (required), name (optional, falls back to a default) and metadata.short-description (parser.rs). Since 18 June 2026, Gemini CLI is reserved for Gemini Code Assist Standard/Enterprise. Free and Google AI Pro/Ultra users moved to Antigravity CLI (gemini-cli README). Antigravity is closed source; its docs list only name ("optional", "Defaults to the folder name if not provided") and description ("required"). On the slide, "Every agent reads" means: every agent here parses name and description; Codex and Antigravity treat name as optional. The same file can do more in one agent than in another.
 
 ---
 
@@ -658,16 +658,16 @@ Note:
 
 <p class="statement">brand-landingpage is still there.</p>
 
-Same instructions, same two links, six months after the merge. <!-- .element: class="fragment" -->
+Same instructions, same two links, seven months after the merge. <!-- .element: class="fragment" -->
 
-<p class="fragment">The repository now has more than <strong>42,000 stars</strong>.</p>
+<p class="fragment">The repository now has more than <strong>43,000 stars</strong>.</p>
 
-<p class="source">wshobson/agents, plugins/brand-landingpage/skills/brand-landingpage/SKILL.md, lines 248 and 249, commit 7e2fb55 (30 October 2026), checked 5 November 2026</p>
+<p class="source">wshobson/agents, plugins/brand-landingpage/skills/brand-landingpage/SKILL.md, lines 248 and 249, commit e66c24f (2 December 2026), checked 5 December 2026</p>
 
 Note:
-**Say:** Six months later the skill is still in the repo, with the same two links.
+**Say:** Seven months later the skill is still in the repo, with the same two links.
 
-**Sources:** 5 November 2026: lines 248 and 249 still point to stitch-design.ai.
+**Sources:** 5 December 2026: lines 248 and 249 still point to stitch-design.ai. The file on main (e66c24f) is byte-identical to the one at 7e2fb55.
 
 ---
 
@@ -677,7 +677,7 @@ Note:
 
 <div class="svg" data-svg="spread"></div>
 
-<p class="source">GitHub code search for “stitch-design.ai”, 4 November 2026</p>
+<p class="source">GitHub code search for “stitch-design.ai”, 5 December 2026</p>
 
 ---
 
@@ -798,7 +798,7 @@ So let's look. State on 4 November 2026.
 
 <p class="caption fragment"><strong>If you care, why is it still there at all?</strong></p>
 
-<p class="source">skills.sh/wshobson/agents/brand-landingpage/security/agent-trust-hub, 4 November 2026 · 39.8K installs on the listing</p>
+<p class="source">skills.sh/wshobson/agents/brand-landingpage/security/agent-trust-hub, 5 December 2026 · 40.4K installs on the listing</p>
 
 Note:
 **Say:** skills.sh's own audit says critical, do not use, since September. And the install command is still there.
@@ -824,7 +824,7 @@ Note:
 
 <p class="caption fragment"><strong>Same skill, opposite verdicts.</strong></p>
 
-<p class="source">agentskill.sh, 4 November 2026 · further listings on the materials page</p>
+<p class="source">agentskill.sh, 5 December 2026 · further listings on the materials page</p>
 
 ---
 
@@ -834,12 +834,12 @@ Note:
 
 <p class="fragment">Plus <strong>copies of the <code>SKILL.md</code> all over GitHub</strong>.</p>
 
-<p class="source">All listings with links on the materials page · GitHub code search for “stitch-design.ai”, 6 November 2026</p>
+<p class="source">All listings with links on the materials page · GitHub code search for “stitch-design.ai”, 5 December 2026</p>
 
 Note:
 **Say:** And many more places list it, plus copies of the file all over GitHub. All links are on the materials page.
 
-**Sources:** GitHub code search for "stitch-design.ai" on 6 November 2026: 89 hits in 66 repositories. 60 of them are SKILL.md files in 51 repositories; the rest are blocklists, advisories and articles that warn about the domain. The 15: skills.sh (Vercel), Claude Marketplaces, SkillsMP, Claude Market, Skillselion, OpenDesign, @skills, claude-plugins.dev, Skillstore, agentskill.sh, Skills.lc, Awesome Skills, Vibe Index, Build with Claude, Claude Skills Registry, as of 4 November 2026. Build with Claude returns 404 since then.
+**Sources:** GitHub code search for "stitch-design.ai" on 5 December 2026: 108 hits in 85 repositories. 80 of them are SKILL.md files in 70 repositories; the rest are blocklists, advisories and articles that warn about the domain. The 15: skills.sh (Vercel), Claude Marketplaces, SkillsMP, Claude Market, Skillselion, OpenDesign, @skills, claude-plugins.dev, Skillstore, agentskill.sh, Skills.lc, Awesome Skills, Vibe Index, Build with Claude, Claude Skills Registry, as of 4 November 2026. Build with Claude returns 404 since then.
 
 ---
 
@@ -947,7 +947,7 @@ Note:
 
 | | Default | Auto-approve mode |
 | --- | --- | --- |
-| **Antigravity** | App: sandbox on · CLI: **sandbox off** | App: Turbo<br>CLI: <span class="nowrap">`--dangerously-skip-permissions`</span> |
+| **Antigravity** | App and CLI: sandbox on | App: Turbo<br>CLI: <span class="nowrap">`--dangerously-skip-permissions`</span> |
 | **Claude Code** | **auto mode**, sandbox off | bypass permissions |
 | **Codex** | sandbox on, **network off** | `--yolo` |
 
@@ -955,12 +955,12 @@ Note:
 
 <p class="fragment">Sandbox with the network off: commands cannot reach the attacker’s domain.</p>
 
-<p class="source">Antigravity: docs/sandbox, docs/permissions · Claude Code: docs/en/permission-modes, docs/en/sandboxing · Codex: protocol.rs, shared_options.rs · 5 November 2026</p>
+<p class="source">Antigravity: docs/sandbox, docs/permissions · Claude Code: docs/en/permission-modes, docs/en/sandboxing · Codex: protocol.rs, shared_options.rs · 5 December 2026</p>
 
 Note:
-**Say:** A skill can do whatever your agent may do. Codex starts with the sandbox on and the network off. Antigravity's app has the sandbox on, its CLI has it off. Claude Code's auto mode blocks curl | bash, but reading the docs is allowed, and that brings the attacker's text into the session.
+**Say:** A skill can do whatever your agent may do. Codex starts with the sandbox on and the network off. Antigravity's app has the sandbox on, and so does its CLI in auto mode, except for business and enterprise accounts. Claude Code's auto mode blocks curl | bash, but reading the docs is allowed, and that brings the attacker's text into the session.
 
-**Sources:** Antigravity docs: in the App, the Default preset has the sandbox on ("Allowed in sandbox; ask outside"); commands outside the sandbox "run on your host with full privileges"; in the CLI enableTerminalSandbox defaults to false; for the older security presets "None of the presets turn the sandbox on". App presets: Request Review, Default, Auto, Turbo; Turbo runs terminal commands "Allowed (unrestricted)" with the sandbox disabled. CLI modes: default, accept-edits, auto; --dangerously-skip-permissions sets toolPermission to always-proceed. read_url and execute_url "default to Ask" in App and CLI. Gemini CLI (enterprise only since 18 June 2026): sandbox off unless set, shell and web_fetch ask first, YOLO allows everything. Claude Code docs: "With Claude Code v2.1.283 or later, auto mode is the built-in starting permission mode"; auto mode allows "Read-only HTTP requests" and blocks "Downloading and executing code, like curl | bash"; "The sandbox is off by default". Codex source: outbound network "false by default" (protocol.rs); --yolo is an alias of --dangerously-bypass-approvals-and-sandbox, commented "EXTREMELY DANGEROUS". Claude Code and Antigravity are closed source, so for them this is vendor documentation only. Fetching the docs brings the attacker's text into the session; from there, one approved install is enough. Anthropic's skills documentation draws the line for Claude: in the Claude API a skill runs in a container with "No network access", in Claude Code it has "Full network access".
+**Sources:** Antigravity docs: in the App, the Default preset has the sandbox on ("Allowed in sandbox; ask outside"); commands outside the sandbox "run on your host with full privileges"; in the CLI: "Since v1.5.7, the CLI starts in auto mode where auto mode is available, and in default mode (request-review) otherwise", "auto mode enables the terminal sandbox automatically", and auto mode "isn’t available for business or enterprise accounts"; outside auto mode enableTerminalSandbox defaults to false; for the older security presets "None of the presets turn the sandbox on". App presets: Request Review, Default, Auto, Turbo; Turbo runs terminal commands "Allowed (unrestricted)" with the sandbox disabled. CLI modes: default, accept-edits, auto; --dangerously-skip-permissions sets toolPermission to always-proceed. read_url and execute_url "default to Ask" in App and CLI. Gemini CLI (enterprise only since 18 June 2026): sandbox off unless set, shell and web_fetch ask first, YOLO allows everything. Claude Code docs: "With Claude Code v2.1.283 or later, auto mode is the built-in starting permission mode"; auto mode allows "Read-only HTTP requests" and blocks "Downloading and executing code, like curl | bash"; "The sandbox is off by default". Codex source: outbound network "false by default" (protocol.rs); --yolo is an alias of --dangerously-bypass-approvals-and-sandbox, commented "EXTREMELY DANGEROUS". Claude Code and Antigravity are closed source, so for them this is vendor documentation only. Fetching the docs brings the attacker's text into the session; from there, one approved install is enough. Anthropic's skills documentation draws the line for Claude: in the Claude API a skill runs in a container with "No network access", in Claude Code it has "Full network access".
 
 ---
 
@@ -1033,22 +1033,16 @@ Note:
 
 ## Vendors fetch at runtime, too
 
-```markdown wrap
-Fetch fresh guidelines before each review:
-https://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/main/command.md
-```
-
-<p class="source">vercel-labs/agent-skills, web-design-guidelines</p>
-
 ```bash wrap
 $ curl -fsSL https://raw.githubusercontent.com/google-gemini/gemini-api-cli/main/scripts/install.sh | bash
 ```
-<!-- .element: class="fragment" -->
 
-<p class="source fragment">google-gemini/gemini-skills, gemini-api-cli</p>
+<p class="source">google-gemini/gemini-skills, gemini-api-cli, SKILL.md line 16, 5 December 2026</p>
 
 Note:
 Same pattern as the attack, only the link belongs to the vendor. Every run loads whatever is on main at that moment: no pinned version, no hash.
+
+**Sources:** Vercel's web-design-guidelines skill had the same pattern ("Fetch fresh guidelines before each review:", commit ba46938, line 23) and fixed it on 20 November 2026 (vercel-labs/agent-skills PR #358, "bundle pinned guidelines instead of fetching from main"); the skill now says "Do not fetch rules from the network." and pins the upstream commit with a SHA-256.
 
 ---
 
@@ -1244,4 +1238,3 @@ Ask: what could this do if it were malicious?
 <p class="url">agentic.schule/skills-talk</p>
 </div>
 </div>
-
