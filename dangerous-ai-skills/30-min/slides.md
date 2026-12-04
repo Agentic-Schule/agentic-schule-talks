@@ -406,23 +406,6 @@ Note:
 
 ---
 
-<span class="kicker">An agent reviewed a skill for agents</span>
-
-<figure class="meme">
-<video src="img/irony.mp4" data-autoplay loop muted playsinline></video>
-<img class="meme-print" src="img/irony-poster.webp" alt="Jacksepticeye irons his own face">
-<figcaption>The irony!</figcaption>
-</figure>
-
-<p class="source">Clip: jacksepticeye, “KISS ME JACK! | Reading Your Comments #55”, YouTube</p>
-
-Note:
-**Say:** An agent reviewed a skill written for agents. Pause.
-
-**Sources:** youtube.com/watch?v=yPR-1c9v4ZQ, 2:10 to 2:14, without sound.
-
----
-
 <span class="kicker">brand-landingpage · June 2026</span>
 
 ## All three scanners said: safe
@@ -583,6 +566,21 @@ Note:
 
 ---
 
+<span class="kicker">The one exception I make</span>
+
+<p class="statement">I prefer skills from dedicated teams.</p>
+
+<p class="fragment">For example: the <strong>Angular team’s</strong> skills.</p>
+
+<p class="source">github.com/angular/skills, mirrored from angular/angular</p>
+
+Note:
+**Say:** My preference: skills from a dedicated team that owns them, reviews every change and answers for them, like the Angular team. Other vendors have good policies too, but even they fetch at runtime.
+
+**Sources:** angular/skills is mirrored from the angular/angular monorepo, where the Angular team reviews every change. A dedicated team owns the skill, reviews every change and answers for it. That is why I make this exception to Anthropic's advice to use only skills you wrote yourself or got from Anthropic.
+
+---
+
 <span class="kicker">Still want an untrusted skill?</span>
 
 ## The five-minute check
@@ -617,41 +615,6 @@ A skill is prose. Write it yourself, or let your agent write it. <!-- .element: 
 
 Note:
 /security-review reviews the diff of your branch against origin, so the new skill must be in that diff.
-
----
-
-<span class="kicker">The end of the AIR report</span>
-
-## The whole story was a marketing stunt
-
-> That’s why we built AIR Marketplace.
-
-<p class="fragment"><strong>Yet another marketplace.</strong></p>
-
-<p class="source">AIR Security, “The Story of Skills”, 22 June 2026, last section</p>
-
-Note:
-**Say:** And how does the AIR report end? With an ad. The whole story leads to their own product: one more marketplace.
-
-
----
-
-<span class="kicker">One more marketplace to fix marketplaces</span>
-
-<div class="meme-pair">
-<figure class="meme">
-<video src="img/irony.mp4" data-autoplay loop muted playsinline></video>
-<img class="meme-print" src="img/irony-poster.webp" alt="Jacksepticeye irons his own face">
-<figcaption>The irony!</figcaption>
-</figure>
-<figure class="meme">
-<video src="img/irony.mp4" data-autoplay loop muted playsinline></video>
-<img class="meme-print" src="img/irony-poster.webp" alt="Jacksepticeye irons his own face">
-<figcaption>The irony!</figcaption>
-</figure>
-</div>
-
-<p class="source">Clip: jacksepticeye, “KISS ME JACK! | Reading Your Comments #55”, YouTube</p>
 
 ---
 
