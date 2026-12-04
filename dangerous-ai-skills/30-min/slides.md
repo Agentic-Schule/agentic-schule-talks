@@ -37,8 +37,6 @@ If most hands go down at the third question, that gap is what this talk is about
 
 <!-- .slide: data-state="chapter" class="chapter" -->
 
-<span class="kicker">Part 1</span>
-
 ## I have a challenge for you
 
 <p class="chapter-sub">Find the attack.</p>
@@ -310,8 +308,6 @@ One command, and the skill is installed. <!-- .element: class="fragment" -->
 
 <!-- .slide: data-state="chapter" class="chapter" -->
 
-<span class="kicker">Part 2</span>
-
 ## <span class="nowrap">How brand-landingpage</span> reached people
 
 ---
@@ -572,6 +568,12 @@ Note:
 <li class="fragment"><strong>Look into the scripts</strong> and everything it wants to install</li>
 <li class="fragment"><strong>Origin over popularity</strong>: who submitted it?</li>
 </ol>
+
+---
+
+<!-- .slide: data-state="chapter" class="chapter" -->
+
+## The best protection
 
 ---
 
