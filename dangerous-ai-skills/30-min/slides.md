@@ -198,25 +198,6 @@ A reviewer reads Phase 0, ticks it off, scrolls through the interview framework,
 
 ---
 
-<span class="kicker">Try it yourself</span>
-
-## Clicking the link proves nothing
-
-```bash
-$ curl -sI https://stitch-design.ai/docs/sdk/ai-sdk
-HTTP/2 302
-location: https://stitch.withgoogle.com/docs/sdk/ai-sdk
-```
-
-<p class="source">curl -sI, 5 December 2026</p>
-
-Note:
-**Say:** This is what you see today: a redirect to Google. Don't open it in the browser here, curl only shows the headers. It is the state of this one moment, and that state belongs to somebody else.
-
-**Sources:** Resting state on 5 December 2026 (curl -sI).
-
----
-
 <span class="kicker">Can scanners learn this?</span>
 
 ## A scanner can learn a phrase
