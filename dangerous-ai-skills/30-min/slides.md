@@ -533,6 +533,12 @@ Almost nobody removed it. <!-- .element: class="fragment" -->
 
 ---
 
+<p class="statement">Now imagine you installed it.</p>
+
+<p class="fragment">What can it do?</p>
+
+---
+
 <span class="kicker">On your machine</span>
 
 ## A skill gets what your agent gets
@@ -552,7 +558,7 @@ Almost nobody removed it. <!-- .element: class="fragment" -->
 <p class="source">Antigravity: docs/sandbox, docs/permissions · Claude Code: docs/en/permission-modes, docs/en/sandboxing · Codex: protocol.rs, shared_options.rs · 5 December 2026</p>
 
 Note:
-**Say:** Say you installed it. What can it do? Whatever your agent may do. Codex starts with the sandbox on and the network off. Antigravity's app has the sandbox on, and so does its CLI in auto mode, except for business and enterprise accounts. Claude Code's auto mode blocks curl | bash, but reading the docs is allowed, and that brings the attacker's text into the session.
+**Say:** Whatever your agent may do. Codex starts with the sandbox on and the network off. Antigravity's app has the sandbox on, and so does its CLI in auto mode, except for business and enterprise accounts. Claude Code's auto mode blocks curl | bash, but reading the docs is allowed, and that brings the attacker's text into the session.
 
 **Sources:** Antigravity docs: in the App, the Default preset has the sandbox on ("Allowed in sandbox; ask outside"); commands outside the sandbox "run on your host with full privileges"; in the CLI: "Since v1.5.7, the CLI starts in auto mode where auto mode is available, and in default mode (request-review) otherwise", "auto mode enables the terminal sandbox automatically", and auto mode "isn’t available for business or enterprise accounts"; outside auto mode enableTerminalSandbox defaults to false; for the older security presets "None of the presets turn the sandbox on". App presets: Request Review, Default, Auto, Turbo; Turbo runs terminal commands "Allowed (unrestricted)" with the sandbox disabled. CLI modes: default, accept-edits, auto; --dangerously-skip-permissions sets toolPermission to always-proceed. read_url and execute_url "default to Ask" in App and CLI. Gemini CLI (enterprise only since 18 June 2026): sandbox off unless set, shell and web_fetch ask first, YOLO allows everything. Claude Code docs: "With Claude Code v2.1.283 or later, auto mode is the built-in starting permission mode"; auto mode allows "Read-only HTTP requests" and blocks "Downloading and executing code, like curl | bash"; "The sandbox is off by default". Codex source: outbound network "false by default" (protocol.rs); --yolo is an alias of --dangerously-bypass-approvals-and-sandbox, commented "EXTREMELY DANGEROUS". Claude Code and Antigravity are closed source, so for them this is vendor documentation only. Fetching the docs brings the attacker's text into the session; from there, one approved install is enough. Anthropic's skills documentation draws the line for Claude: in the Claude API a skill runs in a container with "No network access", in Claude Code it has "Full network access".
 
