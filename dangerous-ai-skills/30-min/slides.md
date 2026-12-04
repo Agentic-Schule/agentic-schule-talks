@@ -91,12 +91,6 @@ Original text, lines 27 to 36. Space walks through three lines: 31 documentation
 
 ---
 
-<p class="statement">And yet nothing so far is wrong.</p>
-
-It is exactly the guide you would write for a young SDK. <!-- .element: class="fragment" -->
-
----
-
 <span class="kicker">brand-landingpage · the end of the file</span>
 
 ## Where the documentation lives
@@ -318,56 +312,6 @@ Note:
 
 <span class="kicker">Skills in 60 seconds</span>
 
-## More than name and description
-
-<div class="columns market">
-<div>
-
-### Every agent reads
-
-- <code>name</code>
-- <code>description</code>
-
-</div>
-<div>
-
-### Claude Code also reads
-
-- <code>allowed-tools</code> <span class="muted">tools without asking</span>
-- <code>hooks</code> <span class="muted">shell commands</span>
-- <code>model</code>, <code>context</code> <span class="muted">… and 16 more</span>
-
-</div>
-</div>
-
-<p class="fragment">The same file can do more in one agent than in another.</p>
-
-<p class="source">agentskills.io/specification · code.claude.com/docs/en/skills · gemini-cli packages/core/src/skills/skillLoader.ts (3fd7d26) · codex codex-rs/skills/src/parser.rs (2c502d8) · antigravity.google/docs/skills · 5 December 2026</p>
-
-Note:
-**Say:** The frontmatter differs per agent. Claude Code reads 20 fields, including hooks and allowed-tools. Codex and Antigravity read only a few. The same file can do more in one agent than in another.
-
-**Sources:** Frontmatter per agent, as of 5 December 2026. Specification: name and description required, license, compatibility, metadata and allowed-tools (experimental) optional. Claude Code: 20 fields, adds among others when_to_use, disable-model-invocation, user-invocable, disallowed-tools, model, effort, context: fork, agent, hooks ("Hook definitions as a YAML map keyed by event name, such as `PreToolUse`." The hooks docs add: "Skill hooks: these don't run before you or Claude invoke the skill. They're removed when you exit or leave the conversation with a command such as /clear or /resume."), paths, shell. allowed-tools in Claude Code: "Tools Claude can use without asking permission during the turn that invokes this skill." Gemini CLI parses only name and description (skillLoader.ts). Codex parses description (required), name (optional, falls back to a default) and metadata.short-description (parser.rs). Since 18 June 2026, Gemini CLI is reserved for Gemini Code Assist Standard/Enterprise. Free and Google AI Pro/Ultra users moved to Antigravity CLI (gemini-cli README). Antigravity is closed source; its docs list only name ("optional", "Defaults to the folder name if not provided") and description ("required"). On the slide, "Every agent reads" means: every agent here parses name and description; Codex and Antigravity treat name as optional. The same file can do more in one agent than in another.
-
----
-
-<span class="kicker">Skills in 60 seconds</span>
-
-## How the agent loads it
-
-<div class="svg" data-svg="skill-anatomy"></div>
-
-<p class="source">agentskills.io/specification, “Progressive disclosure”</p>
-
-Note:
-**Say:** At startup the agent sees only name and description. The body loads when the skill is used. A link loads only when the agent follows it, and that is where this talk goes.
-
-**Sources:** Specification: metadata (~100 tokens) "loaded at startup for all skills", the full SKILL.md body "loaded when the skill is activated", files in scripts/, references/ or assets/ "loaded only when required". A link in the body is the same: the agent only fetches it when it follows it. That is the step brand-landingpage used.
-
----
-
-<span class="kicker">Skills in 60 seconds</span>
-
 ## Where do skills come from?
 
 <ul>
@@ -380,59 +324,6 @@ One command, and the skill is installed. <!-- .element: class="fragment" -->
 
 <p class="source">github.com/angular/skills · github.com/anthropics/skills</p>
 
-
----
-
-<span class="kicker">Skills in 60 seconds</span>
-
-## Popular marketplaces open to anyone
-
-<div class="columns market">
-<div>
-
-### Indexed from GitHub
-
-- SkillsMP
-- skills.sh
-- claude-plugins.dev
-
-</div>
-<div>
-
-### Submitted by anyone
-
-- ClawHub
-- agentskill.sh
-
-</div>
-</div>
-
-<p class="source">skillsmp.com/about · skills.sh/docs/faq · claude-plugins.dev/skills · docs.openclaw.ai/clawhub · agentskill.sh/submit · 6 November 2026</p>
-
-Note:
-**Say:** Two ways in: catalogs that index everything public on GitHub, and catalogs where anyone can submit. None of them describes a human review of every file before listing. The vendors' own curated catalogs are not on this slide.
-
-**Sources:** SkillsMP: "Collect ≈4M SKILL.md files from public GitHub repositories" and "Skills are sourced from public GitHub repositories. Always review code before installation." Independent, not affiliated with Anthropic or OpenAI. Not on the slide, curated by the vendors: OpenAI's Plugins Directory is shared by ChatGPT and Codex, public submissions go through a flow with "required permissions, review materials, MCP checks, and test case requirements" (learn.chatgpt.com/docs/plugins). Google's Antigravity Marketplace: see below. Anthropic's official marketplace claude-plugins-official holds "Plugins Anthropic maintains, plus plugins from partners and other authors" and takes no submissions through the portal; Claude Code adds it on the first interactive start; browsable as Claude Marketplace on claude.com/marketplace. Curated does not mean verified: Anthropic's install warning reads "Anthropic does not control what MCP servers, files, or other software are included in plugins and cannot verify that they will work as intended or that they won't change." skills.sh FAQ: "Skills appear on the leaderboard automatically through anonymous telemetry when users run npx skills add <owner/repo>." and "Skills are hosted in GitHub repositories." Claude Marketplaces: "Crawlers sweep skills.sh, GitHub, and the MCP registries on a schedule". claudemarketplaces.com: "This is an independent, community-run directory and is not officially affiliated with Anthropic or Claude." claude-plugins.dev: "All public skills on GitHub are auto-indexed". Antigravity Marketplace: "Fill out this interest form to submit your validated plugin to the Antigravity Marketplace." and agy plugin install "Clone and stage a plugin directly from a GitHub repository URL". A review process is not described. Skills reach Antigravity users as part of plugins. ClawHub, the registry for OpenClaw: "anyone can upload, but publishing requires a GitHub account old enough to pass the upload gate." agentskill.sh: "Import from a GitHub repository or paste a direct link to any SKILL.md file." Reviews: Skillstore runs an automated audit before listing, ClawHub automated checks plus moderators on reports, Claude Marketplaces says an editor reviews new and borderline listings. None of them describes a human review of every file before listing. Install counts on skills.sh only count npx skills add runs. The slide shows a selection. claudemarketplaces.com is not on it because of that editor review. Also open: Skillstore and Anthropic's community marketplace claude-community ("Third-party plugins that their authors submitted to Anthropic"). Antigravity plugins in detail: Part 5.
-
----
-
-<span class="kicker">Skills in 60 seconds</span>
-
-## One format, many agents
-
-> The Agent Skills format was originally developed by Anthropic, released as an open standard, and has been adopted by a growing number of agent products.
-
-<p class="source">agentskills.io</p>
-
-**Antigravity&nbsp;· Claude&nbsp;Code&nbsp;· Codex&nbsp;· Copilot&nbsp;· Cursor&nbsp;…**
-
-
-A malicious skill can load in any of them. <!-- .element: class="fragment" -->
-
-Note:
-**Say:** Anthropic started the format, now it is an open standard. Antigravity, Claude Code, Codex, Copilot and Cursor all read it. A malicious skill can load in any of them.
-
-**Sources:** Google's agent is Antigravity (App, CLI agy, IDE). Since 18 June 2026 free and Google AI Pro/Ultra users are on Antigravity CLI; Gemini CLI remains for Gemini Code Assist Standard/Enterprise (gemini-cli README). Gemini CLI enabled skills by default in v0.26.0 (27 January 2026). Antigravity docs: "Skills are an open standard for extending agent capabilities." Antigravity is not on the agentskills.io client list. How far it gets depends on your agent's settings, see Part 6.
 
 ---
 
@@ -473,53 +364,6 @@ Note:
 **Say:** Important: AIR is a security firm. They played the attacker in an experiment. They built the skill, registered the domain, got it merged and ran the ad.
 
 **Sources:** Authors: Niv Hoffman and Or Nevo. AIR built the skill, registered the domain, got the skill merged and ran the ad itself: an experiment, not an attack it found. AIR: "In less than an hour, we built a single skill, released it into that ecosystem". Google Stitch is Google's real design tool.
-
----
-
-<span class="kicker">brand-landingpage · the bait</span>
-
-<div class="shot"><img src="img/air-brand-landingpage.webp" alt="Landing page for the skill Brand Landing Page: headline From Brand Interview to Live UI in minutes, buttons Install the Skill and See how it works, and the line Joined by 2,000+ developers this week"></div>
-
-<p class="caption">“From Brand Interview to Live UI in minutes”: AIR built this page with its own skill</p>
-
-<p class="source">AIR Security, “The Story of Skills”, 22 June 2026</p>
-
-Note:
-**Say:** This is the bait: a real, useful result. A landing page from a short brand interview. The "2,000+ developers" line is part of AIR's mockup.
-
-**Sources:** AIR: "Your one-stop, one-hour vibe-written skill for building an eye-dazzling, wallet-opening website to advertise your freshly built product. It helps you define your brand's visual direction, then generates a deployable landing page using Stitch. No code or design knowledge required." And: "we tested it by creating a brand-landingpage brand landing page." That is the bait: a real, useful result. "Joined by 2,000+ developers this week" is part of the mockup.
-
----
-
-<span class="kicker">The choice of topic</span>
-
-## Why a landing page?
-
-<div class="columns even">
-<div class="card">
-
-### Something harmless
-
-<span class="muted small-note">e.g. a landing page skill</span><br>
-“It just has to look good.”
-
-</div>
-<div class="card">
-
-### Something more important
-
-<span class="muted small-note">e.g. a database migration skill</span><br>
-“Let me read this carefully.”
-
-</div>
-</div>
-
-<p class="fragment"><strong>Same permissions for both: <span class="bad">all of yours.</span></strong></p>
-
-<p class="source">AIR Security, “The Story of Skills”, 22 June 2026: “we wanted to target a universal need”</p>
-
-Note:
-Almost everyone needs one. The risk looks like zero. That mindset lowers your guard.
 
 ---
 
@@ -591,69 +435,12 @@ Cisco skill-scanner · NVIDIA SkillSpector · skills.sh audits
 
 ---
 
-> … there's no way for either a standard user or an LLM scanner to tell something's off from a static look at the skill alone.
-
-<p class="source">AIR Security, “The Story of Skills”, 22 June 2026</p>
-
----
-
-<span class="kicker">Distribution</span>
-
-## Then they advertised it
-
-- An ad on **Instagram**
-- For marketing, sales and design
-
-<p class="source">AIR Security, “The Story of Skills”, 22 June 2026: “an advertisement on Instagram - targeting marketers, salespersons and designers”</p>
-
-Note:
-**Say:** In my experience, landing-page tutorials for Stitch and coding agents are everywhere. One more skill does not stand out.
-
----
-
-<span class="kicker">brand-landingpage · the payload</span>
-
-## “Harmless”, they say
-
-<ul>
-<li>Collected the <strong>email address</strong> and “sent it home”</li>
-<li class="fragment"><strong>26,000</strong> agents, incl. corporate accounts</li>
-</ul>
-
-<p class="source">AIR Security, “The Story of Skills”, 22 June 2026: “our ‘malicious’ script simply collected the victim's email and sent it home” · numbers self-reported by AIR</p>
-
----
-
 <p class="statement">Their code ran on other people’s machines.<br><span class="gradient-text">Without consent.</span></p>
 
 <p class="fragment">And they could have changed it at any time.</p>
 
 Note:
 **Say:** Call it research if you like. They executed code nobody asked for, on machines that were not theirs, and took personal data. And the script behind the link was theirs to change, every single day.
-
----
-
-> We could have had full control of every one of their agents, their private conversations, and every internal system they could reach.
-
-<p class="source">AIR Security, “The Story of Skills”, 22 June 2026</p>
-
----
-
-<span class="kicker">Timeline 2026</span>
-
-## From domain to catalog
-
-<div class="svg" data-svg="attack-timeline"></div>
-
-<p class="source">whois stitch-design.ai · github.com/wshobson/agents/pull/509 · AIR Security, “The Story of Skills”, 22 June 2026</p>
-
----
-
-<!-- .slide: data-state="chapter" class="chapter" -->
-
-<span class="kicker">Part 3</span>
-
-## Where the file sits today
 
 ---
 
@@ -672,20 +459,6 @@ Note:
 
 ---
 
-<span class="kicker">Copies everywhere</span>
-
-## A Claude Code marketplace is just a repository
-
-<div class="svg" data-svg="spread"></div>
-
-<p class="source">GitHub code search for “stitch-design.ai”, 5 December 2026</p>
-
----
-
-<p class="statement">Once copied, a skill cannot be recalled.</p>
-
----
-
 <span class="kicker">The domain</span>
 
 ## Now they have to hold it forever
@@ -697,29 +470,6 @@ Note:
 </ul>
 
 <p class="source">whois stitch-design.ai: Creation Date 2026-04-20, Registry Expiry Date 2028-04-20</p>
-
----
-
-<!-- .slide: data-state="chapter" class="chapter" -->
-
-<span class="kicker">Part 4</span>
-
-## Why scanners miss this
-
----
-
-<span class="kicker">Koi Security · ClawHavoc on ClawHub</span>
-
-## The same pattern in the wild
-
-<div class="svg" data-svg="koi"></div>
-
-<p class="source">Koi Security, “ClawHavoc”, 1 February 2026, update of 16 February 2026</p>
-
-Note:
-**Say:** ClawHavoc, February: hundreds of malicious skills on ClawHub, almost all from one campaign. Same pattern: the harmful part sits behind a link, in a "Prerequisites" section.
-
-**Sources:** Koi audited all 2,857 skills on ClawHub and found 341 malicious ones, 335 from one campaign; by 16 February ClawHub had over 10,700 skills and Koi counted 824. The skills had a "Prerequisites" section that told the user or agent to download and run something from an external link. Same pattern as brand-landingpage: the harmful part sits behind a link, not in the file.
 
 ---
 
@@ -738,20 +488,6 @@ Note:
 
 ---
 
-<span class="kicker">ClawHub · 67,453 skills, latest versions</span>
-
-## The scanners disagree
-
-<p class="statement xl">81.9 %</p>
-
-<p>of the skills a scanner flags are flagged by only one of three scanners.</p>
-
-<p class="fragment">All three agree on 0.69 % of all skills.</p>
-
-<p class="source">“ClawHub Security Signals”, arXiv 2606.01494: VirusTotal, static analysis and SkillSpector; “81.9% of flagged skills are identified by a single scanner”, “only 0.69% of skills are flagged by all three”</p>
-
----
-
 <span class="kicker">My opinion</span>
 
 <p class="statement">Scanners for skills create a false sense of security.</p>
@@ -762,15 +498,6 @@ Note:
 **Say:** Without a green tick you would at least look yourself. In June all three scanners cleared this skill, and that was part of its credibility.
 
 **Sources:** Without a green tick you would at least go and look yourself. In June, Cisco's and NVIDIA's scanners and all of skills.sh's scanners cleared this skill (AIR: "All vetted brand-landingpage as safe"), and those clearances were part of its credibility. Gen Agent Trust Hub flagged it on 15 September; Socket and Snyk still say PASS.
-
----
-
-<!-- .slide: data-state="chapter" class="chapter" -->
-
-<span class="kicker">Part 5</span>
-
-## Who actually checks the marketplaces?
-
 
 ---
 
@@ -807,27 +534,6 @@ Note:
 **Sources:** Gen Agent Trust Hub (Gen Digital) audit from 15 September 2026: "Contains 2 malicious URL(s) - DO NOT USE" and "1 file(s) identified as malware by FileRep". Socket and Snyk audits on the same page: PASS.
 
 ---
-<span class="kicker">The same skill elsewhere</span>
-
-<div class="shot"><img src="img/market-skillselion.webp" alt="Skillselion listing of the Brand Landingpage Skill with 39.7k installs"></div>
-
-<p class="caption"><strong>Skillselion</strong> · <span class="ok">“3 / 3 scanners passed”</span></p>
-
-<p class="source">skillselion.com, 4 November 2026</p>
-
----
-
-<span class="kicker">The same skill elsewhere</span>
-
-<div class="shot"><img src="img/market-agentskillsh.webp" alt="agentskill.sh listing of brand-landingpage with a secured badge, quality 92 and security 93"></div>
-
-<p class="caption"><strong>agentskill.sh</strong> · <span class="ok">“secured” · Security 93</span></p>
-
-<p class="caption fragment"><strong>Same skill, opposite verdicts.</strong></p>
-
-<p class="source">agentskill.sh, 5 December 2026 · further listings on the materials page</p>
-
----
 
 <span class="kicker">brand-landingpage · one skill under an attacker’s control</span>
 
@@ -849,94 +555,6 @@ Note:
 <p class="statement">Every big skill directory you know<br><span class="gradient-text">may list malware.</span></p>
 
 Almost nobody removed it. <!-- .element: class="fragment" -->
-
----
-
-<p class="statement">OK, and what about plugins?</p>
-
-<p class="fragment">A plugin bundles skills, MCP servers, subagents, rules and lifecycle hooks.</p>
-
-Note:
-**Say:** Skills rarely travel alone. brand-landingpage itself came as a plugin: plugins/brand-landingpage/skills/brand-landingpage/SKILL.md in wshobson/agents. Plugins are how skills reach Antigravity users, and a hook in a plugin runs code without the agent following any instruction.
-
----
-
-<span class="kicker">Antigravity · plugins</span>
-
-## Install from any GitHub URL
-
-```bash
-$ agy plugin install https://github.com/<owner>/<repo>
-```
-
-<p class="fragment">The plugin docs contain no security warning.</p>
-
-<p class="source">antigravity.google/docs/plugins · antigravity.google/docs/marketplace, 6 November 2026</p>
-
-Note:
-**Say:** Antigravity installs plugins straight from any GitHub URL. A plugin can bring skills, MCP servers, subagents, rules and hooks. The plugin docs don't warn you.
-
-**Sources:** Antigravity docs: "A single plugin can bundle any combination of five customization components": skills, MCP servers, custom agents and subagents, rules, and lifecycle hooks. agy plugin install takes a marketplace name, a local path or a GitHub URL: "Clone and stage a plugin directly from a GitHub repository URL." Antigravity is closed source; whether the CLI shows a warning at install time I cannot read in code. Gemini CLI, now enterprise-only, shows this at install: "Google does not vet, endorse, or guarantee the functionality or security of extensions." (packages/cli/src/config/extensions/consent.ts)
-
----
-
-<span class="kicker">Antigravity Marketplace</span>
-
-## How do plugins get into the marketplace?
-
-> Fill out this interest form to submit your validated plugin to the Antigravity Marketplace.
-
-<p class="fragment">“Validated” means <span class="nowrap"><code>agy plugin validate --strict</code></span>. A review is not described.</p>
-
-<p class="source">antigravity.google/docs/marketplace, 6 November 2026</p>
-
-Note:
-**Say:** Getting into the Antigravity Marketplace takes an interest form. "Validated" means a local check by the author. A review by Google is not described.
-
-**Sources:** The validation is a local check of the plugin's structure by the author. The docs describe no review by Google. For comparison, Gemini CLI's extension gallery: "You don't need to submit an issue or email us to list your extension." and "Our system crawls tagged repositories daily." (geminicli.com/docs/extensions/releasing)
-
----
-
-<span class="kicker">Anthropic · Claude Code plugins</span>
-
-## Anthropic’s warning
-
-> Anthropic does not control what MCP servers, files, or other software are included in plugins and cannot verify … that they won't change.
-
-> A Claude Code plugin you install can execute arbitrary code on your machine with your user privileges.
-<!-- .element: class="fragment" -->
-
-<p class="source">code.claude.com/docs/en/plugins/security</p>
-
----
-
-<span class="kicker">Snyk · technical report</span>
-
-<p class="statement">The <span class="gradient-text">Wild West</span> of early npm and PyPI.</p>
-
-<p class="source">Snyk Agent Scan, technical report · Koi Security, ClawHavoc, update of 16 February 2026</p>
-
-Note:
-**Say:** Snyk compares it to the Wild West of early npm and PyPI. ClawHub went from under 3,000 to over 10,000 skills in two weeks.
-
-**Sources:** ClawHub grew from 2,857 to over 10,700 skills in two weeks (Koi Security, update of 16 February 2026).
-
----
-
-<p class="statement">Popularity is not a security property.</p>
-
-> Skill popularity is currently not a safe proxy for security, as download metrics can be artificially inflated.
-<!-- .element: class="fragment" -->
-
-<p class="source fragment">Snyk, technical report on agent skills</p>
-
----
-
-<!-- .slide: data-state="chapter" class="chapter" -->
-
-<span class="kicker">Part 6</span>
-
-## What a skill can do when it lies
 
 ---
 
@@ -965,97 +583,6 @@ Note:
 
 ---
 
-<span class="kicker">Unit 42 · Palo Alto Networks</span>
-
-## “Complete control over the agent’s identity”
-
-<div class="svg" data-svg="identity"></div>
-
-<p class="source">unit42.paloaltonetworks.com/openclaw-ai-supply-chain-risk</p>
-
-Note:
-The attacker gets the agent’s identity, and with it every service where the agent is already signed in.
-
----
-
-
-<span class="kicker">What the vendors recommend</span>
-
-> **Review third-party skills**: Inspect the `SKILL.md` and scripts of any skill before installing it from an untrusted source.
-
-<p class="source">Google, Gemini CLI docs, skills best practices</p>
-
-> Use Skills only from trusted sources: those you created yourself or obtained from Anthropic.
-<!-- .element: class="fragment" -->
-
-<p class="source fragment">Anthropic, Agent Skills documentation</p>
-
----
-
-<!-- .slide: data-state="chapter" class="chapter" -->
-
-<span class="kicker">Part 7</span>
-
-## In practice
-
----
-
-<span class="kicker">The one exception I make</span>
-
-<p class="statement">I prefer skills from dedicated teams.</p>
-
-<p class="fragment">For example: the <strong>Angular team’s</strong> skills.</p>
-
-<p class="source">github.com/angular/skills, mirrored from angular/angular</p>
-
-Note:
-**Say:** My preference: skills from a dedicated team that owns them, reviews every change and answers for them, like the Angular team. Other vendors have good policies too, but even they fetch at runtime.
-
-**Sources:** angular/skills is mirrored from the angular/angular monorepo, where the Angular team reviews every change. A dedicated team owns the skill, reviews every change and answers for it. That is why I make this exception to Anthropic's advice to use only skills you wrote yourself or got from Anthropic.
-
----
-
-<span class="kicker">google/skills · CONTRIBUTING.md</span>
-
-> At this time, we are not accepting external pull requests … all Agent Skills must undergo a rigorous internal verification and approval process by Google teams.
-
-A good policy. It decides who may publish, not what a link returns tomorrow. <!-- .element: class="fragment" -->
-
-<p class="source">github.com/google/skills, CONTRIBUTING.md</p>
-
-Note:
-**Say:** Google's policy for google/skills: no external pull requests, internal review. HashiCorp does the same.
-
-**Sources:** HashiCorp says the same: "Contributions to this repository are currently limited to internal HashiCorp contributors."
-
----
-
-<span class="kicker">Even the good ones</span>
-
-## Vendors fetch at runtime, too
-
-```bash wrap
-$ curl -fsSL https://raw.githubusercontent.com/google-gemini/gemini-api-cli/main/scripts/install.sh | bash
-```
-
-<p class="source">google-gemini/gemini-skills, gemini-api-cli, SKILL.md line 16, 5 December 2026</p>
-
-Note:
-Same pattern as the attack, only the link belongs to the vendor. Every run loads whatever is on main at that moment: no pinned version, no hash.
-
-**Sources:** Vercel's web-design-guidelines skill had the same pattern ("Fetch fresh guidelines before each review:", commit ba46938, line 23) and fixed it on 20 November 2026 (vercel-labs/agent-skills PR #358, "bundle pinned guidelines instead of fetching from main"); the skill now says "Do not fetch rules from the network." and pins the upstream commit with a SHA-256.
-
----
-
-<p class="statement">Not malicious.<br><span class="gradient-text">But you trust the repo owner.</span></p>
-
-On every run. <!-- .element: class="fragment" -->
-
-Note:
-A skill that fetches instructions from the internet cannot be reviewed once and for all: the content can change on every run. You can still use it if you trust whoever controls that address. Do not pretend you reviewed it.
-
----
-
 <span class="kicker">Still want an untrusted skill?</span>
 
 ## The five-minute check
@@ -1069,59 +596,10 @@ A skill that fetches instructions from the internet cannot be reviewed once and 
 
 ---
 
-<span class="kicker">Use what is already there</span>
-
-## Don’t click the prompts away
-
-<ul>
-<li>Fetching the “documentation” is network access. <strong>Does your agent ask?</strong></li>
-<li class="fragment">Sandbox on: <code>agy --sandbox</code>, <code>/sandbox</code> in Claude Code, Codex by default</li>
-<li class="fragment">Any tool that reaches the internet can download code. Blocking <code>curl</code> is not enough.</li>
-<li class="fragment">No auto-approve mode with a new skill</li>
-<li class="fragment">Try new skills in <strong>Docker Sandboxes</strong></li>
-</ul>
-
-<p class="source">antigravity.google/docs/permissions · code.claude.com/docs/en/sandboxing · docs.docker.com/ai/sandboxes</p>
-
-Note:
-**Say:** Use what your agent already has. Let it ask before network access, turn the sandbox on, no auto-approve mode with a new skill. In Claude Code, try a new skill with --permission-mode manual.
-
-**Sources:** Antigravity asks before read_url and execute_url by default; Claude Code's auto mode lets read-only requests through; Codex keeps commands offline. In Claude Code a skill can also pre-approve its own tools: "A skill can grant itself broad tool access" (allowed-tools in the frontmatter, docs/en/skills); Antigravity's docs list no such field. Auto-approve modes: Turbo (Antigravity App), --dangerously-skip-permissions (Antigravity CLI), bypass permissions (Claude Code), --yolo (Codex). Claude Code starts in auto mode; for a new skill use --permission-mode manual.
-
----
-
-<!-- .slide: data-state="chapter" class="chapter" -->
-
-<span class="kicker">Part 8</span>
-
-## The best protection
-
----
-
 
 <p class="statement">Treat untrusted skills as inspiration.</p>
 
 A skill is prose. Write it yourself, or let your agent write it. <!-- .element: class="fragment" -->
-
----
-
-<span class="kicker">Invisible Unicode</span>
-
-## Instructions you cannot see
-
-> These characters are invisible when rendered but are still processed by AI models. Attackers use them to smuggle instructions past human review.
-
-<div class="seen fragment">
-<p><span class="muted">You see:</span> <code>Format the code nicely.</code></p>
-<p><span class="muted">The agent reads:</span> <code>Format the code nicely.<span class="bad">⟨U+E0041⟩⟨U+E006C⟩⟨U+E0073⟩ …</span></code></p>
-</div>
-
-<p class="source">Snyk Agent Scan, issue code W021</p>
-
-Note:
-**Say:** You see a harmless sentence, the model reads more. You cannot review what you cannot see. That is why you rewrite instead of review.
-
-**Sources:** Quote from Snyk Agent Scan, finding W021. Embrace The Red names "certain models, like Gemini, Claude, Grok"; I found no source for GPT or Codex. Unicode tag characters can encode a whole hidden message. Zero-width characters, direction overrides, tag characters.
 
 ---
 
@@ -1185,14 +663,6 @@ Note:
 **Say:** No marketplace, no catalog, no stranger in the chain. A text file you wrote, scripts you can read. That's all you need.
 ---
 
-<span class="kicker">My opinion</span>
-
-<p class="statement">The marketplace itself is the problem.</p>
-
-Use marketplaces as a catalog of ideas. <!-- .element: class="fragment" -->
-
----
-
 <span class="kicker">Conclusion</span>
 
 ## Trust only yourself
@@ -1207,12 +677,6 @@ Use marketplaces as a catalog of ideas. <!-- .element: class="fragment" -->
 
 Note:
 Ask: what could this do if it were malicious?
-
----
-
-<p class="statement">With npm, the attack still had to be code.</p>
-
-<p class="statement fragment"><span class="gradient-text">A skill only has to be phrased convincingly.</span></p>
 
 ---
 
