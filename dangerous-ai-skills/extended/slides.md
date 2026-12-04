@@ -1147,10 +1147,10 @@ Note:
 <li class="fragment"><strong class="emph">Same for code</strong>: have it rewritten</li>
 </ol>
 
-<p class="fragment">Finally: Claude Code’s <code>/security-review</code> never hurts.</p>
+<p class="fragment">Finally: a security review never hurts, e.g. <code>/security-review</code> in Claude Code.</p>
 
 Note:
-/security-review reviews the diff of your branch against origin, so the new skill must be in that diff.
+/security-review reviews the diff of your branch against origin, so the new skill must be in that diff. Gemini CLI has /security:analyze from Google's security extension (gemini-cli-extensions/security, also based on the branch diff). Antigravity has no built-in equivalent: ask the agent for a security review of the diff.
 
 ---
 
