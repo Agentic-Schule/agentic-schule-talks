@@ -438,9 +438,7 @@ Note:
 
 <p class="statement">Their code ran on other people’s machines.<br><span class="gradient-text">Without consent.</span></p>
 
-<p class="fragment">What it really did? We only have their word for it.</p>
-
-<p class="fragment"><strong class="emph">And they can flip the switch again. Any day.</strong></p>
+<p><span class="fragment">What it really did? We only have their word for it.</span><br><span class="fragment">And they can flip the switch again. Any day.</span></p>
 
 Note:
 **Say:** Call it research if you like. The researchers flipped the switch, and their script ran on machines that were not theirs, without consent. They say it only collected an email address. We only have their word for it. And it is not over: the domain is still theirs, the skill is still listed. They can flip the switch again, any day, and change their mind about what the script does.
