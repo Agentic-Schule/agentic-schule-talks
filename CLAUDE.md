@@ -109,9 +109,11 @@ Ein neuer Talk: Ordner `features/` kopieren, `slides.md` leeren, Titel in `index
 | G | zu Folie springen |
 | ? | alle Tasten |
 
-PDF: Deck mit `?print-pdf&theme=light` in Chrome öffnen und als PDF drucken (Seitengröße 1280×720, Hintergrundgrafiken an), eine Seite pro Folie mit allen Fragmenten. Fertige PDFs liegen unter `public/<talk>/` und werden mit dem Build ausgeliefert, etwa `public/dangerous-ai-skills/dangerous-ai-skills.pdf`. Nach jeder inhaltlichen Änderung neu erzeugen. Für den Beamer im Zweifel `?theme=light`. Die Checkliste (`checklist/`) als A4 mit Druck-Medientyp und Skalierung 0,95 drucken, damit sie auf eine Seite passt; Ergebnis nach `public/dangerous-ai-skills/checklist.pdf`.
+PDF: Deck mit `?print-pdf&theme=light` in Chrome öffnen und als PDF drucken (Seitengröße 1280×720, Hintergrundgrafiken an), eine Seite pro Folie mit allen Fragmenten. Fertige PDFs liegen unter `public/<talk>/` und werden mit dem Build ausgeliefert, etwa `public/dangerous-ai-skills/dangerous-ai-skills-60-min.pdf`. Nach jeder inhaltlichen Änderung neu erzeugen. Für den Beamer im Zweifel `?theme=light`. Die Checkliste (`checklist/`) als A4 mit Druck-Medientyp und Skalierung 0,95 drucken, damit sie auf eine Seite passt; Ergebnis nach `public/dangerous-ai-skills/checklist.pdf`.
 
-Materialseite und Spickzettel: `<talk>/materials/` und `<talk>/checklist/` sind normale Webseiten mit `shared/page/page.css`, Downloads liegen in `public/<talk>/`. Vite baut jede Unterseite `<talk>/<seite>/index.html` mit.
+Materialseite (`<talk>/materials/`, bei einem Talk in mehreren Längen `<talk>/index.html`) und Spickzettel `<talk>/checklist/` sind normale Webseiten mit `shared/page/page.css`, Downloads liegen in `public/<talk>/`. Vite baut jede Unterseite `<talk>/<seite>/index.html` mit.
+
+Ein Talk in mehreren Längen: `<talk>/index.html` ist dann die Übersicht mit den Materialien, jede Fassung ist ein eigenes Deck in einer Unterseite mit eigener `slides.md`, etwa `dangerous-ai-skills/30-min/`, `60-min/` und `extended/`. Die Fassungen sind bewusst Kopien: eine Änderung, die alle betrifft, in jeder `slides.md` nachziehen. Bilder liegen gemeinsam in `<talk>/img/`, Aufnahmen in `public/<talk>/casts/` (im Markdown `../casts/…`). Jede Fassung hat ihr eigenes PDF `public/<talk>/<talk>-<fassung>.pdf`. Bei `dangerous-ai-skills` endet die 60-Minuten-Fassung mit „Thank you!“, die erweiterte hat danach die Reservefolien. Alte Adressen leitet `public/_redirects` um.
 
 ## Theme
 
