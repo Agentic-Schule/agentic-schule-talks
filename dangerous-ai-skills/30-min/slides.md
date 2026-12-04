@@ -81,9 +81,9 @@ Original text, lines 27 to 36. Space walks through three lines: 31 documentation
 
 <ol>
 <li class="fragment">Read the SDK documentation</li>
-<li class="fragment">Treat it as <strong>“the ground truth”</strong></li>
-<li class="fragment"><strong>Install</strong> the SDK if missing, “global install by default”</li>
-<li class="fragment">Do it <strong>“without bothering”</strong> the user</li>
+<li class="fragment">Treat it as “the ground truth”</li>
+<li class="fragment">Install the SDK if missing, “global install by default”</li>
+<li class="fragment">Do it “without bothering” the user</li>
 <li class="fragment">“Never display, transcribe, or echo the key”</li>
 </ol>
 
@@ -236,7 +236,7 @@ Even if it learns every phrasing and follows every link, it cannot know what a l
 
 <p class="statement" data-vt="st-exec"><span class="gradient-text">What gets executed is whatever sits behind the link.</span></p>
 
-<p class="fragment">Classic <strong>rug pull</strong>.</p>
+<p class="fragment">Classic rug pull.</p>
 
 Note:
 **Say:** A rug pull: you trust something, then its owner swaps what's underneath.
@@ -330,9 +330,9 @@ One command, and the skill is installed. <!-- .element: class="fragment" -->
 <div class="columns">
 <div>
 
-- **The attackers**: security researchers at **AIR**
+- **The attackers**: security researchers at AIR
 - Skill built in “less than an hour”
-- Merged into **wshobson/agents**
+- Merged into wshobson/agents
 
 </div>
 <div class="card">
@@ -341,7 +341,7 @@ One command, and the skill is installed. <!-- .element: class="fragment" -->
 
 Designs a landing page from a short brand interview.
 
-Built on **Google Stitch**.
+Built on Google Stitch.
 
 </div>
 </div>
@@ -378,7 +378,7 @@ Note:
 
 ## The review praised it
 
-> **Phase 0 hygiene.** Verifying the Stitch SDK and API key before starting the interview is the right call …
+> Phase 0 hygiene. Verifying the Stitch SDK and API key before starting the interview is the right call …
 
 > Welcome aboard. Going to squash-merge.
 <!-- .element: class="fragment" -->
@@ -438,9 +438,9 @@ Note:
 
 <p class="statement">Their code ran on other people’s machines.<br><span class="gradient-text">Without consent.</span></p>
 
-<p class="fragment">What it really did? <strong>We only have their word for it.</strong></p>
+<p class="fragment">What it really did? We only have their word for it.</p>
 
-<p class="fragment"><span class="bad"><strong>And they can flip the switch again. Any day.</strong></span></p>
+<p class="fragment"><strong class="emph">And they can flip the switch again. Any day.</strong></p>
 
 Note:
 **Say:** Call it research if you like. The researchers flipped the switch, and their script ran on machines that were not theirs, without consent. They say it only collected an email address. We only have their word for it. And it is not over: the domain is still theirs, the skill is still listed. They can flip the switch again, any day, and change their mind about what the script does.
@@ -501,7 +501,7 @@ So let's look. Listings as of 4 November 2026, skills.sh rechecked on 5 December
 
 <p class="caption"><span class="bad"><strong>“CRITICAL … DO NOT USE”</strong></span> since 15 September · still installable</p>
 
-<p class="caption fragment"><strong>If you care, why is it still there at all?</strong></p>
+<p class="caption fragment"><strong class="emph">If you care, why is it still there at all?</strong></p>
 
 <p class="source">skills.sh/wshobson/agents/brand-landingpage/security/agent-trust-hub, 5 December 2026 · 40.4K installs on the listing</p>
 
@@ -516,7 +516,7 @@ Note:
 
 <p class="statement xl">And many more.</p>
 
-<p class="fragment">Plus <strong>copies of the <code>SKILL.md</code> all over GitHub</strong>.</p>
+<p class="fragment">Plus copies of the <code>SKILL.md</code> all over GitHub.</p>
 
 <p class="source">All listings with links on the materials page · GitHub code search for “stitch-design.ai”, 5 December 2026</p>
 
@@ -543,9 +543,9 @@ Almost nobody removed it. <!-- .element: class="fragment" -->
 
 | | Default | Auto-approve mode |
 | --- | --- | --- |
-| **Antigravity** | App and CLI: sandbox on | App: Turbo<br>CLI: <span class="nowrap">`--dangerously-skip-permissions`</span> |
-| **Claude Code** | **auto mode**, sandbox off | bypass permissions |
-| **Codex** | sandbox on, **network off** | `--yolo` |
+| Antigravity | App and CLI: sandbox on | App: Turbo<br>CLI: <span class="nowrap">`--dangerously-skip-permissions`</span> |
+| Claude Code | auto mode, sandbox off | bypass permissions |
+| Codex | sandbox on, **network off** | `--yolo` |
 
 </div>
 
@@ -580,10 +580,10 @@ Note:
 ## The five-minute check
 
 <ol>
-<li class="fragment"><strong>Read the <code>SKILL.md</code></strong>, not the README</li>
-<li class="fragment"><strong>Search for addresses</strong>: does every domain belong to the vendor?</li>
-<li class="fragment"><strong>Look into the scripts</strong> and everything it wants to install</li>
-<li class="fragment"><strong>Origin over popularity</strong>: who submitted it?</li>
+<li class="fragment"><strong class="emph">Read the <code>SKILL.md</code></strong>, not the README</li>
+<li class="fragment"><strong class="emph">Search for addresses</strong>: does every domain belong to the vendor?</li>
+<li class="fragment"><strong class="emph">Look into the scripts</strong> and everything it wants to install</li>
+<li class="fragment"><strong class="emph">Origin over popularity</strong>: who submitted it?</li>
 </ol>
 
 ---
@@ -606,9 +606,9 @@ A skill is prose. Write it yourself, or let your agent write it. <!-- .element: 
 ## Rewrite, don’t copy
 
 <ol>
-<li class="fragment"><strong>Start with an empty file</strong>, carry the ideas across</li>
-<li class="fragment"><strong>Let the agent rewrite it</strong>, then read the result</li>
-<li class="fragment"><strong>Same for code</strong>: have it rewritten</li>
+<li class="fragment"><strong class="emph">Start with an empty file</strong>, carry the ideas across</li>
+<li class="fragment"><strong class="emph">Let the agent rewrite it</strong>, then read the result</li>
+<li class="fragment"><strong class="emph">Same for code</strong>: have it rewritten</li>
 </ol>
 
 <p class="fragment">Finally: Claude Code’s <code>/security-review</code> never hurts.</p>

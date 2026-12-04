@@ -8,7 +8,7 @@
   --code-bg: #261e33;
   --code-text: #f8f8f2;
   --code-inline-bg: rgba(255, 255, 255, 0.08);
-  --code-inline: #f481b1;
+  --code-inline: #efedf4;
   --hl-comment: #d4d0ab;
   --hl-variable: #ffa07a;
   --hl-number: #f5ab35;
@@ -22,7 +22,7 @@
   --code-bg: #f6f8fa;
   --code-text: #24292f;
   --code-inline-bg: rgba(27, 31, 35, 0.07);
-  --code-inline: #a50e55;
+  --code-inline: #1e1e1e;
   /* alle Tokens mindestens 7:1 auf --code-bg (WCAG AAA), weil Beamer Kontrast schlucken */
   --hl-comment: #555555;
   --hl-variable: #a8150f;

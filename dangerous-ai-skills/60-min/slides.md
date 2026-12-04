@@ -80,9 +80,9 @@ Original text, lines 27 to 36. Space walks through three lines: 31 documentation
 
 <ol>
 <li class="fragment">Read the SDK documentation</li>
-<li class="fragment">Treat it as <strong>“the ground truth”</strong></li>
-<li class="fragment"><strong>Install</strong> the SDK if missing, “global install by default”</li>
-<li class="fragment">Do it <strong>“without bothering”</strong> the user</li>
+<li class="fragment">Treat it as “the ground truth”</li>
+<li class="fragment">Install the SDK if missing, “global install by default”</li>
+<li class="fragment">Do it “without bothering” the user</li>
 <li class="fragment">“Never display, transcribe, or echo the key”</li>
 </ol>
 
@@ -254,7 +254,7 @@ Even if it learns every phrasing and follows every link, it cannot know what a l
 
 <p class="statement" data-vt="st-exec"><span class="gradient-text">What gets executed is whatever sits behind the link.</span></p>
 
-<p class="fragment">Classic <strong>rug pull</strong>.</p>
+<p class="fragment">Classic rug pull.</p>
 
 ---
 <!-- .slide: data-state="chapter" class="chapter" -->
@@ -450,9 +450,9 @@ Note:
 <div class="columns">
 <div>
 
-- **The attackers**: security researchers at **AIR**
+- **The attackers**: security researchers at AIR
 - Skill built in “less than an hour”
-- Merged into **wshobson/agents**
+- Merged into wshobson/agents
 
 </div>
 <div class="card">
@@ -461,7 +461,7 @@ Note:
 
 Designs a landing page from a short brand interview.
 
-Built on **Google Stitch**.
+Built on Google Stitch.
 
 </div>
 </div>
@@ -513,7 +513,7 @@ Note:
 </div>
 </div>
 
-<p class="fragment"><strong>Same permissions for both: <span class="bad">all of yours.</span></strong></p>
+<p class="fragment"><strong class="emph">Same permissions for both:</strong> <strong>all of yours.</strong></p>
 
 <p class="source">AIR Security, “The Story of Skills”, 22 June 2026: “we wanted to target a universal need”</p>
 
@@ -545,7 +545,7 @@ Note:
 
 ## The review praised it
 
-> **Phase 0 hygiene.** Verifying the Stitch SDK and API key before starting the interview is the right call …
+> Phase 0 hygiene. Verifying the Stitch SDK and API key before starting the interview is the right call …
 
 > Welcome aboard. Going to squash-merge.
 <!-- .element: class="fragment" -->
@@ -615,7 +615,7 @@ Note:
 ## “Harmless”, they say
 
 <ul>
-<li>Collected the <strong>email address</strong> and “sent it home”</li>
+<li>Collected the email address and “sent it home”</li>
 <li class="fragment"><strong>26,000</strong> agents, incl. corporate accounts</li>
 </ul>
 
@@ -625,7 +625,7 @@ Note:
 
 <p class="statement">Their code ran on other people’s machines.<br><span class="gradient-text">Without consent.</span></p>
 
-<p class="fragment"><span class="bad"><strong>And they can flip the switch again. Any day.</strong></span></p>
+<p class="fragment"><strong class="emph">And they can flip the switch again. Any day.</strong></p>
 
 Note:
 **Say:** Call it research if you like. They executed code nobody asked for, on machines that were not theirs, and took personal data. And it is not over: the domain is still theirs, the skill is still listed. They can flip the switch again, any day, and change their mind about what the script does.
@@ -796,7 +796,7 @@ So let's look. State on 4 November 2026.
 
 <p class="caption"><span class="bad"><strong>“CRITICAL … DO NOT USE”</strong></span> since 15 September · still installable</p>
 
-<p class="caption fragment"><strong>If you care, why is it still there at all?</strong></p>
+<p class="caption fragment"><strong class="emph">If you care, why is it still there at all?</strong></p>
 
 <p class="source">skills.sh/wshobson/agents/brand-landingpage/security/agent-trust-hub, 5 December 2026 · 40.4K installs on the listing</p>
 
@@ -810,7 +810,7 @@ Note:
 
 <div class="shot"><img src="img/market-skillselion.webp" alt="Skillselion listing of the Brand Landingpage Skill with 39.7k installs"></div>
 
-<p class="caption"><strong>Skillselion</strong> · <span class="ok">“3 / 3 scanners passed”</span></p>
+<p class="caption"><strong class="emph">Skillselion</strong> · <span class="ok">“3 / 3 scanners passed”</span></p>
 
 <p class="source">skillselion.com, 4 November 2026</p>
 
@@ -820,9 +820,9 @@ Note:
 
 <div class="shot"><img src="img/market-agentskillsh.webp" alt="agentskill.sh listing of brand-landingpage with a secured badge, quality 92 and security 93"></div>
 
-<p class="caption"><strong>agentskill.sh</strong> · <span class="ok">“secured” · Security 93</span></p>
+<p class="caption"><strong class="emph">agentskill.sh</strong> · <span class="ok">“secured” · Security 93</span></p>
 
-<p class="caption fragment"><strong>Same skill, opposite verdicts.</strong></p>
+<p class="caption fragment"><strong class="emph">Same skill, opposite verdicts.</strong></p>
 
 <p class="source">agentskill.sh, 5 December 2026 · further listings on the materials page</p>
 
@@ -832,7 +832,7 @@ Note:
 
 <p class="statement xl">And many more.</p>
 
-<p class="fragment">Plus <strong>copies of the <code>SKILL.md</code> all over GitHub</strong>.</p>
+<p class="fragment">Plus copies of the <code>SKILL.md</code> all over GitHub.</p>
 
 <p class="source">All listings with links on the materials page · GitHub code search for “stitch-design.ai”, 5 December 2026</p>
 
@@ -947,9 +947,9 @@ Note:
 
 | | Default | Auto-approve mode |
 | --- | --- | --- |
-| **Antigravity** | App and CLI: sandbox on | App: Turbo<br>CLI: <span class="nowrap">`--dangerously-skip-permissions`</span> |
-| **Claude Code** | **auto mode**, sandbox off | bypass permissions |
-| **Codex** | sandbox on, **network off** | `--yolo` |
+| Antigravity | App and CLI: sandbox on | App: Turbo<br>CLI: <span class="nowrap">`--dangerously-skip-permissions`</span> |
+| Claude Code | auto mode, sandbox off | bypass permissions |
+| Codex | sandbox on, **network off** | `--yolo` |
 
 </div>
 
@@ -1060,10 +1060,10 @@ A skill that fetches instructions from the internet cannot be reviewed once and 
 ## The five-minute check
 
 <ol>
-<li class="fragment"><strong>Read the <code>SKILL.md</code></strong>, not the README</li>
-<li class="fragment"><strong>Search for addresses</strong>: does every domain belong to the vendor?</li>
-<li class="fragment"><strong>Look into the scripts</strong> and everything it wants to install</li>
-<li class="fragment"><strong>Origin over popularity</strong>: who submitted it?</li>
+<li class="fragment"><strong class="emph">Read the <code>SKILL.md</code></strong>, not the README</li>
+<li class="fragment"><strong class="emph">Search for addresses</strong>: does every domain belong to the vendor?</li>
+<li class="fragment"><strong class="emph">Look into the scripts</strong> and everything it wants to install</li>
+<li class="fragment"><strong class="emph">Origin over popularity</strong>: who submitted it?</li>
 </ol>
 
 ---
@@ -1073,7 +1073,7 @@ A skill that fetches instructions from the internet cannot be reviewed once and 
 ## Don’t click the prompts away
 
 <ul>
-<li>Fetching the “documentation” is network access. <strong>Does your agent ask?</strong></li>
+<li>Fetching the “documentation” is network access. <strong class="emph">Does your agent ask?</strong></li>
 <li class="fragment">Sandbox on: <code>agy --sandbox</code>, <code>/sandbox</code> in Claude Code, Codex by default</li>
 <li class="fragment">Any tool that reaches the internet can download code. Blocking <code>curl</code> is not enough.</li>
 <li class="fragment">No auto-approve mode with a new skill</li>
@@ -1129,9 +1129,9 @@ Note:
 ## Rewrite, don’t copy
 
 <ol>
-<li class="fragment"><strong>Start with an empty file</strong>, carry the ideas across</li>
-<li class="fragment"><strong>Let the agent rewrite it</strong>, then read the result</li>
-<li class="fragment"><strong>Same for code</strong>: have it rewritten</li>
+<li class="fragment"><strong class="emph">Start with an empty file</strong>, carry the ideas across</li>
+<li class="fragment"><strong class="emph">Let the agent rewrite it</strong>, then read the result</li>
+<li class="fragment"><strong class="emph">Same for code</strong>: have it rewritten</li>
 </ol>
 
 <p class="fragment">Finally: Claude Code’s <code>/security-review</code> never hurts.</p>
