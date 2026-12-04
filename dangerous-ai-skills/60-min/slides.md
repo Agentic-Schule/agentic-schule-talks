@@ -450,7 +450,7 @@ Note:
 <div class="columns">
 <div>
 
-- Security firm **AIR** plays the attacker
+- **The attackers**: security researchers at **AIR**
 - Skill built in “less than an hour”
 - Merged into **wshobson/agents**
 
@@ -469,9 +469,9 @@ Built on **Google Stitch**.
 <p class="source">AIR Security, “The Story of Skills”, 22 June 2026 (vendor report, self-reported numbers)</p>
 
 Note:
-**Say:** Important: AIR is a security firm. They played the attacker in an experiment. They built the skill, registered the domain, got it merged and ran the ad.
+**Say:** The attackers were security researchers at AIR. They call it an experiment. But whoever runs code on other people's machines without permission is an attacker. They built the skill, registered the domain, got it merged and ran the ad.
 
-**Sources:** Authors: Niv Hoffman and Or Nevo. AIR built the skill, registered the domain, got the skill merged and ran the ad itself: an experiment, not an attack it found. AIR: "In less than an hour, we built a single skill, released it into that ecosystem". Google Stitch is Google's real design tool.
+**Sources:** Authors: Niv Hoffman and Or Nevo. AIR built the skill, registered the domain, got the skill merged and ran the ad itself: AIR calls it an experiment; it was not an attack AIR found, AIR carried it out. AIR: "In less than an hour, we built a single skill, released it into that ecosystem". Google Stitch is Google's real design tool.
 
 ---
 
