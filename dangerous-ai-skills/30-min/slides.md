@@ -399,10 +399,10 @@ Cisco skill-scanner · NVIDIA SkillSpector · skills.sh audits
 
 <p class="fragment">What it really did? <strong>We only have their word for it.</strong></p>
 
-<p class="fragment">And they could have changed it at any time.</p>
+<p class="fragment"><span class="bad"><strong>And they can flip the switch again. Any day.</strong></span></p>
 
 Note:
-**Say:** Call it research if you like. They flipped the switch, and their script ran on machines that were not theirs, without consent. They say it only collected an email address. We only have their word for it. And the script behind the link was theirs to change, every single day.
+**Say:** Call it research if you like. They flipped the switch, and their script ran on machines that were not theirs, without consent. They say it only collected an email address. We only have their word for it. And it is not over: the domain is still theirs, the skill is still listed. They can flip the switch again, any day, and change their mind about what the script does.
 
 **Sources:** AIR Security, "The Story of Skills": "our 'malicious' script simply collected the victim's email and sent it home". The numbers are self-reported by AIR.
 

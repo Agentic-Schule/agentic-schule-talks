@@ -625,10 +625,10 @@ Note:
 
 <p class="statement">Their code ran on other people’s machines.<br><span class="gradient-text">Without consent.</span></p>
 
-<p class="fragment">And they could have changed it at any time.</p>
+<p class="fragment"><span class="bad"><strong>And they can flip the switch again. Any day.</strong></span></p>
 
 Note:
-**Say:** Call it research if you like. They executed code nobody asked for, on machines that were not theirs, and took personal data. And the script behind the link was theirs to change, every single day.
+**Say:** Call it research if you like. They executed code nobody asked for, on machines that were not theirs, and took personal data. And it is not over: the domain is still theirs, the skill is still listed. They can flip the switch again, any day, and change their mind about what the script does.
 
 ---
 
